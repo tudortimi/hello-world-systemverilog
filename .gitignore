@@ -12,3 +12,6 @@ qrun.out/
 # Xcelium
 xcelium.d/
 xrun.history
+
+# Verilator
+obj_dir/
