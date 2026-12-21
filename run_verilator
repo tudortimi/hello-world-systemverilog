@@ -1,0 +1,1 @@
+verilator --binary --top-module top src/main/sv/top.sv && ./obj_dir/Vtop
